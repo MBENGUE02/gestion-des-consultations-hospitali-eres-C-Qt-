@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>image/admin.jpg</file>
+        <file>image/patient.jpg</file>
+        <file>image/recherche.jpg</file>
+        <file>image/OIP (6).jpg</file>
+        <file>image/person_13924070.png</file>
+        <file>image/group_13936186.png</file>
+    </qresource>
+</RCC>

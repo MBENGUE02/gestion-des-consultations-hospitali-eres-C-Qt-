@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>medecin</class>
+ <widget class="QDialog" name="medecin">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>465</width>
+    <height>453</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>465</width>
+    <height>453</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>465</width>
+    <height>453</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Medecin</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(255, 255, 255);
+background-color: rgb(234, 255, 222);</string>
+  </property>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>130</x>
+     <y>70</y>
+     <width>181</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font:700 12pt &quot;Segoe MDL2 Assets&quot;;
+color: rgba(0, 101, 		22, 	255);
+background-color: none;</string>
+   </property>
+   <property name="text">
+    <string>AJOUT D'UN MEDECIN</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="medecin_mat">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>200</y>
+     <width>371</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit{
+	border-radius : 5px;	
+	font: 10pt &quot;Segoe MDL2 Assets&quot;;
+	border:none;
+	background : none;
+	border-bottom: 1px solid,  green;
+	border-color: rgb(7, 85, 0);
+}
+QLineEdit:Hover{
+	background-color: rgb(255, 255, 255);
+	border-radius : 5px;	
+	border: 1px solid,  green;
+	border-color: rgb(7, 85, 0);
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Enter le matricule du medecin</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>170</y>
+     <width>71</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 10.5pt &quot;Segoe MDL2 Assets&quot;;
+background-color:none;
+color: rgba(0, 101, 		22, 	255);
+text-decoration: underline;
+
+</string>
+   </property>
+   <property name="text">
+    <string>Matricule :</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="medecin_nom">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>290</y>
+     <width>381</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit{
+	border-radius : 5px;	
+	border:none;
+	background : none;
+	border-bottom: 1px solid,  green;
+	border-color: rgb(7, 85, 0);
+	font: 10pt &quot;Segoe MDL2 Assets&quot;;
+}
+QLineEdit:Hover{
+	background-color: rgb(255, 255, 255);
+	border-radius : 5px;	
+	border: 1px solid,  green;
+	border-color: rgb(7, 85, 0);
+}</string>
+   </property>
+   <property name="placeholderText">
+    <string>Enter le nom du medcin</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>260</y>
+     <width>41</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 10.5pt &quot;Segoe MDL2 Assets&quot;;
+background-color:none;
+color: rgba(0, 101, 		22, 	255);
+text-decoration: underline;
+
+</string>
+   </property>
+   <property name="text">
+    <string>Nom :</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>380</y>
+     <width>171</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+	background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(0, 101, 		22, 	255), stop:1 rgba(255, 255, 255, 255));
+	font: 10pt &quot;Segoe MDL2 Assets&quot;;
+	border-radius : 5px;
+	border: 0.8px solid,  green;
+	border-color: rgb(7, 85, 0);	
+}
+QPushButton:Hover{
+		border: 2px solid,  green;
+		font: 11pt &quot;Segoe MDL2 Assets&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string>Annuler</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="add_medecin">
+   <property name="geometry">
+    <rect>
+     <x>260</x>
+     <y>380</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+	background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(0, 101, 		22, 	255), stop:1 rgba(255, 255, 255, 255));
+	font: 10pt &quot;Segoe MDL2 Assets&quot;;
+	border-radius : 5px;
+	border: 0.8px solid,  green;
+	border-color: rgb(7, 85, 0);	
+}
+QPushButton:Hover{
+		border: 2px solid,  green;
+		font: 11pt &quot;Segoe MDL2 Assets&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string>Enregistrer</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>110</y>
+     <width>361</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: none;</string>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Orientation::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>471</width>
+     <height>461</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(253, 255, 252);</string>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+  </widget>
+  <zorder>groupBox</zorder>
+  <zorder>label_4</zorder>
+  <zorder>medecin_mat</zorder>
+  <zorder>label</zorder>
+  <zorder>medecin_nom</zorder>
+  <zorder>label_2</zorder>
+  <zorder>pushButton</zorder>
+  <zorder>add_medecin</zorder>
+  <zorder>line</zorder>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>pushButton</sender>
+   <signal>clicked()</signal>
+   <receiver>medecin</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>295</x>
+     <y>310</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>321</x>
+     <y>366</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>

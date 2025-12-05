@@ -1,0 +1,16 @@
+release/consultation.o
+release/detailconsult.o
+release/main.o
+release/authentificatiin.o
+release/medecin.o
+release/medicament.o
+release/menuacceuil.o
+release/patient.o
+release/qrc_icons.o
+release/moc_authentificatiin.o
+release/moc_consultation.o
+release/moc_detailconsult.o
+release/moc_medecin.o
+release/moc_medicament.o
+release/moc_menuacceuil.o
+release/moc_patient.o

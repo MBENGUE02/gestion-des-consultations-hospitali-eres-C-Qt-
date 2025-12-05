@@ -1,0 +1,16 @@
+debug/consultation.o
+debug/detailconsult.o
+debug/main.o
+debug/authentificatiin.o
+debug/medecin.o
+debug/medicament.o
+debug/menuacceuil.o
+debug/patient.o
+debug/qrc_icons.o
+debug/moc_authentificatiin.o
+debug/moc_consultation.o
+debug/moc_detailconsult.o
+debug/moc_medecin.o
+debug/moc_medicament.o
+debug/moc_menuacceuil.o
+debug/moc_patient.o
